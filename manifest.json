@@ -1,11 +1,17 @@
 {
   "manifest_version": 3,
-  "name": "RegionLens",
-  "version": "1.0.0",
+  "name": "Mobirello",
+  "version": "1.1.0",
   "description": "Офлайн-справочник региональных версий iPhone, Samsung Galaxy и Google Pixel.",
   "action": {
     "default_popup": "index.html",
-    "default_title": "RegionLens · определить версию"
+    "default_title": "Mobirello · определить версию",
+    "default_icon": {
+      "16": "icon16.png",
+      "32": "icon32.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
   },
   "commands": {
     "_execute_action": {
@@ -13,5 +19,11 @@
         "default": "Alt+Shift+R"
       }
     }
+  },
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
   }
 }
