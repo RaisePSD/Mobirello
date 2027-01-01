@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><title>RegionLens</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><svg width="33" height="33" viewBox="0 0 36 36" fill="none" aria-hidden="true"><rect width="36" height="36" rx="11" fill="#125945"/><g stroke="#c0f6cd" stroke-width="1.8"><circle cx="16" cy="16" r="10"/><ellipse cx="16" cy="16" rx="4" ry="10"/><path d="M6 16H26M23 23L30 30" stroke-linecap="round"/></g></svg><b>RegionLens</b><small id="total"></small></header>
+<main>
+<div class="search"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="q" autofocus type="search" autocomplete="off" spellcheck="false" aria-label="Поиск" placeholder="Код, модель или регион"></div>
+<nav id="tabs"></nav>
+<section id="tip" hidden></section>
+<div class="bar"><strong id="title"></strong><button id="pins" hidden></button></div>
+<div id="list"></div>
+<button id="more" hidden>Ещё 20</button>
+<details><summary>Где найти код модели?</summary>
+<p><b>iPhone</b> · Настройки → Основные → Об этом устройстве. Нажмите на артикул, чтобы увидеть A‑номер.</p>
+<p><b>Samsung</b> · Настройки → Сведения о телефоне → Номер модели. CSC ищите в сведениях о ПО, в версии ПО поставщика услуг.</p>
+<p><b>Pixel</b> · Настройки → О телефоне → Нормативная информация. Используйте код с буквой G.</p>
+<p>Не вводите IMEI или серийный номер. Страна сборки, гарантия и блокировка оператора по коду модели не определяются.</p>
+<a target="_blank" href="sources.html">Источники и ограничения ↗</a></details>
+</main><script type="module" src="ui.mjs"></script></body></html>

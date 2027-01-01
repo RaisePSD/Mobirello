@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "RegionLens",
+  "version": "1.0.0",
+  "description": "Офлайн-справочник региональных версий iPhone, Samsung Galaxy и Google Pixel.",
+  "action": {
+    "default_popup": "index.html",
+    "default_title": "RegionLens · определить версию"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Alt+Shift+R"
+      }
+    }
+  }
+}
